@@ -1,6 +1,11 @@
 FROM eclipse-temurin:21-jre-alpine-3.24
 
-LABEL maintainer="Bonitasoft Runtime team <rd.engine@bonitasoft.com>"
+LABEL org.opencontainers.image.authors="Ofelia" \
+      org.opencontainers.image.vendor="Ofelia" \
+      org.opencontainers.image.title="Bonita" \
+      org.opencontainers.image.url="https://www.ofelia.com" \
+      org.opencontainers.image.documentation="https://documentation.ofelia.com" \
+      org.opencontainers.image.source="https://github.com/bonitasoft/bonita-distrib"
 
 # Execute instructions less likely to change first
 

@@ -1,5 +1,5 @@
-Bonitasoft docker images
-=========================
+Ofelia docker images
+=====================
 
 ## Requirement
 
